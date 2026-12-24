@@ -9,7 +9,7 @@ I build projects with Python and web technologies, and I am interested in AI and
 - Flask
 - HTML, CSS
 - SQLite
-- Git and GitHub
+- GitHub
 - Problem Solving
 - Teamwork
 
