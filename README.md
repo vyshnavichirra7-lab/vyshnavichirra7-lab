@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Vyshnavi Chirra 👋
 
-<!--
-**vyshnavichirra7-lab/vyshnavichirra7-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE-AI student at SR University, Warangal.
+I build projects with Python and web technologies, and I am interested in AI and robotics.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- HTML, CSS, JavaScript
+- Git and GitHub
+
+## Projects
+
+- [Consent Attendance Prototype](https://github.com/vyshnavichirra7-lab/consent-attendance-prototype)
+- [Portfolio](https://github.com/vyshnavichirra7-lab/portfolio)
+- [RoboArm 4.0](https://github.com/vyshnavichirra7-lab/roboarm-4-0)
+- [Student Management System](https://github.com/vyshnavichirra7-lab/student-management-system)
+- [Calculator](https://github.com/vyshnavichirra7-lab/calculator)
+- [Todo List](https://github.com/vyshnavichirra7-lab/todo-list)
+
+## Connect With Me
+
+- Portfolio: https://vyshnavichirra7-lab.github.io/portfolio/
+- Location: Hanamkonda, Telangana
